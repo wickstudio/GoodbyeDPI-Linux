@@ -66,7 +66,7 @@ while true; do
                 pacman -Sy --noconfirm base-devel libnetfilter_queue iptables bind
             elif [ -f /etc/fedora-release ]; then
                 echo -e "${GREEN}[✔] Fedora detected.${NC}"
-                dnf groupinstall -y "Development Tools"
+                dnf group install -y "development-tools"
                 dnf install -y libnetfilter_queue-devel iptables bind-utils
             else
                 echo -e "${RED}[!] Unsupported OS. Please install 'make', 'gcc', 'iptables', and 'libnetfilter-queue' manually.${NC}"
